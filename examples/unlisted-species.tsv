@@ -1,0 +1,6 @@
+# id	plot	cohort	species	planted	measured	diameter	height	status
+# populus is deliberately absent from the equation registry
+U-001	P1	U1	populus	2016	2024	14.2	11.4	live
+U-002	P1	U1	populus	2016	2024	12.8	10.7	live
+U-003	P1	U1	populus	2016	2024	0	0	dead
+U-004	P1	U1	pinus	2016	2024	13.1	10.9	live

@@ -1,0 +1,9 @@
+# id	plot	cohort	species	planted	measured	diameter	height	status
+G-001	P1	G1	pinus	2015	2019	5.4	4.6	live
+G-002	P1	G1	pinus	2015	2019	6.1	5	live
+G-003	P1	G1	pinus	2015	2019	4.8	4.2	live
+G-004	P1	G1	pinus	2015	2019	5.9	4.9	live
+G-001	P1	G1	pinus	2015	2024	8.90	7.50	live
+G-002	P1	G1	pinus	2015	2024	9.60	7.90	live
+G-003	P1	G1	pinus	2015	2024	8.30	7.10	live
+G-004	P1	G1	pinus	2015	2024	9.40	7.80	live
