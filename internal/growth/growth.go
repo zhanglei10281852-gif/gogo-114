@@ -96,7 +96,7 @@ func Pairs(before, after []inventory.Stem) (Match, error) {
 		first := earlier[before[index].ID]
 		second, found := later[before[index].ID]
 		if !found {
-			out.Pairs = append(out.Pairs, Pair{ID: first.ID, Before: first})
+			out.Lost = append(out.Lost, first.ID)
 			continue
 		}
 		if second.MeasuredYear <= first.MeasuredYear {
